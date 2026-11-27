@@ -1,5 +1,7 @@
 # ProcureFlow — User Guide
 
+[Ver versión en español](USER_GUIDE.es.md)
+
 ## Purpose
 
 This guide explains how to set up, refresh and use the ProcureFlow workbook in its supported operating environment.

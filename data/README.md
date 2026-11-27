@@ -1,5 +1,7 @@
 # ProcureFlow Data
 
+[Ver versión en español](README.es.md)
+
 ## Official Dataset
 
 ProcureFlow uses the **Aerospace Supply Chain Performance & Forecasting** dataset.

@@ -1,5 +1,7 @@
 # Phase 12 — Final Acceptance Review
 
+[Ver versión en español](PHASE_12_ACCEPTANCE.es.md)
+
 ## Status
 
 [CONFIRMED] FINAL ACCEPTANCE COMPLETE

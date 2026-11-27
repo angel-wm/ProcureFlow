@@ -1,5 +1,7 @@
 # VBA Source
 
+[Ver versión en español](README.es.md)
+
 This directory contains exported Visual Basic for Applications source code from `ProcureFlow.xlsm`.
 
 Repository structure:

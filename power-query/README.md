@@ -1,5 +1,7 @@
 # ProcureFlow — Power Query Source
 
+[Ver versión en español](README.es.md)
+
 This directory contains the text-source representation of the Power Query M code implemented in `workbook/ProcureFlow.xlsm`.
 
 ## Purpose
