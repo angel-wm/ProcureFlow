@@ -2,6 +2,8 @@
 
 [Ver versión en español](README.es.md)
 
+[![Workbook release v1.0.0](https://img.shields.io/badge/Workbook%20release-v1.0.0-6e40c9)](https://github.com/angel-wm/ProcureFlow/releases/tag/v1.0.0) [![Excel 365 Desktop](https://img.shields.io/badge/Excel-365%20Desktop-217346)](#quick-start) [![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+
 ProcureFlow is an Excel-based Procurement & Inventory Management System for inventory monitoring, replenishment decisions, procurement analysis, supplier performance, Quality Control, and management reporting.
 
 It is built as a professional end-to-end Excel solution rather than an isolated dashboard: source data is ingested through Power Query, business rules remain auditable in Excel, Visual Basic for Applications (VBA) orchestrates the supported refresh workflow, and reporting is backed by validation controls and documented test evidence.
