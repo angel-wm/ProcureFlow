@@ -8,6 +8,8 @@ ProcureFlow es un sistema de gestión de compras e inventario en Excel. Permite 
 
 Power Query importa y prepara los datos. Las fórmulas de Excel implementan reglas de negocio auditables, las tablas dinámicas consolidan los resultados y VBA coordina la actualización. El proyecto incluye el libro ejecutable, el código fuente en texto, capturas y evidencia de validación.
 
+**Estado: terminado y publicado.** El libro de Excel validado está disponible en [v1.0.0](https://github.com/angel-wm/ProcureFlow/releases/tag/v1.0.0). El mantenimiento posterior abarca la documentación y las verificaciones del repositorio.
+
 ## A quién le sirve
 
 - Analistas de compras e inventario que necesitan actualizar datos, vigilar existencias e investigar excepciones.
